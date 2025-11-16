@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "product-1",
+      "description": "A minimalist wooden chair with a comfortable cushion.",
+      "imageUrl": "https://images.unsplash.com/photo-1715618368833-752c6b65f51b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwY2hhaXJ8ZW58MHx8fHwxNzYzMjc2NzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist chair"
+    },
+    {
+      "id": "product-2",
+      "description": "A sleek, modern desk lamp with adjustable brightness.",
+      "imageUrl": "https://images.unsplash.com/photo-1510074468346-504b4d8a8630?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVzayUyMGxhbXB8ZW58MHx8fHwxNzYzMjE4MjU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk lamp"
+    },
+    {
+      "id": "product-3",
+      "description": "A set of ceramic coffee mugs in earthy tones.",
+      "imageUrl": "https://images.unsplash.com/photo-1577594829182-ff8eb109760e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBtdWdzfGVufDB8fHx8MTc2MzI3Njc2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee mugs"
+    },
+    {
+      "id": "product-4",
+      "description": "A plush, comfortable throw blanket for cozy evenings.",
+      "imageUrl": "https://images.unsplash.com/photo-1639109743189-91a3ec8b0437?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0aHJvdyUyMGJsYW5rZXR8ZW58MHx8fHwxNzYzMjc2NzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "throw blanket"
+    },
+    {
+      "id": "product-5",
+      "description": "A smart indoor planter that self-waters your plants.",
+      "imageUrl": "https://images.unsplash.com/photo-1676410408633-79228457cec4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzbWFydCUyMHBsYW50ZXJ8ZW58MHx8fHwxNzYzMjc2NzYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart planter"
+    },
+    {
+      "id": "product-6",
+      "description": "A high-fidelity Bluetooth speaker with a vintage design.",
+      "imageUrl": "https://images.unsplash.com/photo-1589001181560-a8df1800e501?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxibHVldG9vdGglMjBzcGVha2VyfGVufDB8fHx8MTc2MzE4MDU3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bluetooth speaker"
+    },
+    {
+      "id": "product-7",
+      "description": "An ergonomic keyboard designed for all-day comfort.",
+      "imageUrl": "https://images.unsplash.com/photo-1653786146466-9ac4d30a47f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlcmdvbm9taWMlMjBrZXlib2FyZHxlbnwwfHx8fDE3NjMyMjY5Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ergonomic keyboard"
+    },
+    {
+      "id": "product-8",
+      "description": "A durable and stylish backpack for daily commute or travel.",
+      "imageUrl": "https://images.unsplash.com/photo-1557275099-861f0a0f5f32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdHlsaXNoJTIwYmFja3BhY2t8ZW58MHx8fHwxNzYzMjA4MjA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stylish backpack"
+    }
+  ]
 }
